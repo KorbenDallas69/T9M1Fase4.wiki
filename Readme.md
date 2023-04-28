@@ -1,4 +1,4 @@
-# Descripción del Problema
+# Descripción del Problema y Solucion
 
 ## Solución
 
