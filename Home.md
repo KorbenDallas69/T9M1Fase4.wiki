@@ -1,1 +1,3 @@
-Welcome to the T9M1Fase4 wiki!
+Bienvenido al wiki del Proyecto Aplicación para el Inventario de Material.
+
+Navega el índice de contenido a tu derecha
